@@ -1,0 +1,51 @@
+{
+  "name": "podcast-assist-web",
+  "version": "0.1.0",
+  "description": "A modern web application for discovering, listening to, and interacting with podcasts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srikruthreddy7/podify.git"
+  },
+  "keywords": [
+    "podcast",
+    "nextjs",
+    "react",
+    "supabase",
+    "livekit",
+    "audio-player"
+  ],
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@livekit/components-react": "^2.6.3",
+    "@livekit/components-styles": "^1.2.0",
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.45.4",
+    "date-fns": "^3.6.0",
+    "fast-xml-parser": "^4.5.0",
+    "framer-motion": "^11.11.17",
+    "livekit-client": "^2.7.0",
+    "next": "15.0.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.5.0",
+    "zustand": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.14.0",
+    "eslint-config-next": "15.0.3",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3"
+  }
+}
